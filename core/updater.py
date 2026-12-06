@@ -37,8 +37,8 @@ APP_NAME = 'MusicalTrainer'
 APP_ID = 'musical_trainer'
 GITHUB_REPO = 'UnifySuite/MusicalTrainer'
 DEFAULT_VERSION = '1.1.1'
-FALLBACK_SETUP_ASSET = 'UnifySuite-MusicalTrainer-Setup.exe'
-FALLBACK_ZIP_ASSET = 'UnifySuite-MusicalTrainer.zip'
+FALLBACK_SETUP_ASSET = 'MusicalTrainer-Setup.exe'
+FALLBACK_ZIP_ASSET = 'MusicalTrainer.zip'
 EXCLUDED_ASSETS = ()
 
 API_URL = f"https://api.github.com/repos/{GITHUB_REPO}/releases/latest"

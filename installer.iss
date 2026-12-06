@@ -1,4 +1,4 @@
-﻿; Script de Inno Setup para MusicalTrainer (UnifySuite)
+; Script de Inno Setup para MusicalTrainer (UnifySuite)
 #define MyAppName "MusicalTrainer"
 #define MyAppVersion "1.0.0"
 #define MyAppPublisher "UnifySuite (Alan Dave)"
@@ -23,7 +23,7 @@ PrivilegesRequired=admin
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir=Output
-OutputBaseFilename=UnifySuite-MusicalTrainer-Setup
+OutputBaseFilename=MusicalTrainer-Setup
 SetupIconFile=assets\hub\UnifySuite.ico
 Compression=lzma2
 SolidCompression=yes
