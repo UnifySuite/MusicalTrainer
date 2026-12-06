@@ -1,6 +1,6 @@
 # MusicalTrainer
 
-**MusicalTrainer** es el conservatorio interactivo de lectura de partituras, teoría musical, instrumentos y entrenamiento auditivo del ecosistema **Media Hub**.
+**MusicalTrainer** es el conservatorio interactivo de lectura de partituras, teoría musical, instrumentos y entrenamiento auditivo del ecosistema **UnifySuite**.
 
 Reimagina y moderniza por completo los entrenadores clásicos de teoría musical con una estética táctil de **Conservatorio & Taller de Luthier** (papel de manuscrito Urtext, nogal, ébano Steinway y bronce), síntesis acústica polifónica en tiempo real y aprendizaje adaptativo.
 

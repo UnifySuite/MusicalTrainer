@@ -1,8 +1,8 @@
-﻿; Script de Inno Setup para MusicalTrainer (Media Hub)
+﻿; Script de Inno Setup para MusicalTrainer (UnifySuite)
 #define MyAppName "MusicalTrainer"
 #define MyAppVersion "1.0.0"
-#define MyAppPublisher "Media Hub (Alan Dave)"
-#define MyAppURL "https://github.com/Media-Hub-Site/MusicalTrainer"
+#define MyAppPublisher "UnifySuite (Alan Dave)"
+#define MyAppURL "https://github.com/UnifySuite/MusicalTrainer"
 #define MyAppExeName "MusicalTrainer.exe"
 
 [Setup]
@@ -23,8 +23,8 @@ PrivilegesRequired=admin
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir=Output
-OutputBaseFilename=MediaHub-MusicalTrainer-Setup
-SetupIconFile=assets\hub\Media-Hub.ico
+OutputBaseFilename=UnifySuite-MusicalTrainer-Setup
+SetupIconFile=assets\hub\UnifySuite.ico
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern

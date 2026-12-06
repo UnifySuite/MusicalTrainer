@@ -1,1 +1,1 @@
-"""UI modules for MediaHub-MusicalTrainer."""
+"""UI modules for UnifySuite-MusicalTrainer."""

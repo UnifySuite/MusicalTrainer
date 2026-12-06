@@ -1,4 +1,4 @@
-name: Build and Release MediaHub-MusicalTrainer
+name: Build and Release UnifySuite-MusicalTrainer
 
 on:
   push:
@@ -56,8 +56,8 @@ jobs:
       - name: Sign Executable Binary (Code Signing)
         shell: pwsh
         env:
-          MEDIAHUB_CERT_BASE64: ${{ secrets.MEDIAHUB_CERT_BASE64 }}
-          MEDIAHUB_CERT_PASSWORD: ${{ secrets.MEDIAHUB_CERT_PASSWORD }}
+          UNIFYSUITE_CERT_BASE64: ${{ secrets.UNIFYSUITE_CERT_BASE64 || secrets.MEDIAHUB_CERT_BASE64 }}
+          UNIFYSUITE_CERT_PASSWORD: ${{ secrets.UNIFYSUITE_CERT_PASSWORD || secrets.MEDIAHUB_CERT_PASSWORD }}
         run: |
           if (Test-Path "dist\MusicalTrainer\MusicalTrainer.exe") {
             .\scripts\sign_binary.ps1 -FilePath "dist\MusicalTrainer\MusicalTrainer.exe"
@@ -68,7 +68,7 @@ jobs:
 
       - name: Compress Build to ZIP
         run: |
-          Compress-Archive -Path "dist\MusicalTrainer\*" -DestinationPath "MediaHub-MusicalTrainer.zip" -Force
+          Compress-Archive -Path "dist\MusicalTrainer\*" -DestinationPath "UnifySuite-MusicalTrainer.zip" -Force
 
       - name: Update Inno Setup AppVersion
         shell: pwsh
@@ -87,13 +87,13 @@ jobs:
       - name: Sign Inno Setup Installer
         shell: pwsh
         env:
-          MEDIAHUB_CERT_BASE64: ${{ secrets.MEDIAHUB_CERT_BASE64 }}
-          MEDIAHUB_CERT_PASSWORD: ${{ secrets.MEDIAHUB_CERT_PASSWORD }}
+          UNIFYSUITE_CERT_BASE64: ${{ secrets.UNIFYSUITE_CERT_BASE64 || secrets.MEDIAHUB_CERT_BASE64 }}
+          UNIFYSUITE_CERT_PASSWORD: ${{ secrets.UNIFYSUITE_CERT_PASSWORD || secrets.MEDIAHUB_CERT_PASSWORD }}
         run: |
-          if (Test-Path "Output\MediaHub-MusicalTrainer-Setup.exe") {
-            .\scripts\sign_binary.ps1 -FilePath "Output\MediaHub-MusicalTrainer-Setup.exe"
+          if (Test-Path "Output\UnifySuite-MusicalTrainer-Setup.exe") {
+            .\scripts\sign_binary.ps1 -FilePath "Output\UnifySuite-MusicalTrainer-Setup.exe"
           } else {
-            Write-Error "No se encontró el instalador a firmar: Output\MediaHub-MusicalTrainer-Setup.exe"
+            Write-Error "No se encontró el instalador a firmar: Output\UnifySuite-MusicalTrainer-Setup.exe"
             exit 1
           }
 
@@ -101,10 +101,10 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.tag_name.outputs.TAG }}
-          name: "MediaHub-MusicalTrainer ${{ steps.tag_name.outputs.TAG }}"
+          name: "UnifySuite-MusicalTrainer ${{ steps.tag_name.outputs.TAG }}"
           files: |
-            MediaHub-MusicalTrainer.zip
-            Output/MediaHub-MusicalTrainer-Setup.exe
+            UnifySuite-MusicalTrainer.zip
+            Output/UnifySuite-MusicalTrainer-Setup.exe
           draft: false
           prerelease: false
         env:

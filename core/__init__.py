@@ -1,1 +1,1 @@
-"""Core engine modules for MediaHub-MusicalTrainer."""
+"""Core engine modules for UnifySuite-MusicalTrainer."""

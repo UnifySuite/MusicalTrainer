@@ -1,7 +1,7 @@
 """
 ui/score_canvas.py
 ──────────────────
-Lienzos vectoriales personalizados con QPainter para MediaHub-MusicalTrainer:
+Lienzos vectoriales personalizados con QPainter para UnifySuite-MusicalTrainer:
   1. ScoreCanvasWidget      — Partitura grabada de alta precisión (4 claves vectoriales + Gran Pentagrama,
                               armaduras, líneas adicionales, acordes, intervalos y guías pedagógicas).
   2. PianoKeyboardWidget    — Teclado de piano de cola interactivo (C3..G5) con fieltro rojo,
@@ -1109,8 +1109,8 @@ class SessionReportDialog(QDialog):
 
         report_lines = [
             "═══════════════════════════════════════════════════════════",
-            "   MEDIAHUB MUSICALTRAINER • CONSERVATORY SESSION REPORT" if lang == "en"
-            else "   MEDIAHUB MUSICALTRAINER • INFORME DE ESTUDIO MUSICAL",
+            "   UNIFYSUITE MUSICALTRAINER • CONSERVATORY SESSION REPORT" if lang == "en"
+            else "   UNIFYSUITE MUSICALTRAINER • INFORME DE ESTUDIO MUSICAL",
             "═══════════════════════════════════════════════════════════",
             f"• Ejercicios respondidos / Total Answered : {curriculum.total_answered}",
             f"• Aciertos / Correct Answers              : {curriculum.total_correct}",

@@ -1,7 +1,7 @@
 """
 core/music_theory.py
 ────────────────────
-Motor musicológico y pedagógico completo para MediaHub-MusicalTrainer.
+Motor musicológico y pedagógico completo para UnifySuite-MusicalTrainer.
 Incluye:
   - Representación diatónica y cromática de notas (NoteSpec) con cálculo exacto de posición
     en pentagrama para 4 claves (Sol, Fa, Do en 3ª Alto, Do en 4ª Tenor y Gran Pentagrama).

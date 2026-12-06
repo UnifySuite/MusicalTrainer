@@ -1,7 +1,7 @@
 """
 ui/main_window.py
 ─────────────────
-Ventana principal de MediaHub-MusicalTrainer ("Conservatorio Interactivo & Laboratorio de Lectura").
+Ventana principal de UnifySuite-MusicalTrainer ("Conservatorio Interactivo & Laboratorio de Lectura").
 Integra las 6 disciplinas clásicas del Music Trainer original más un Explorador Libre (Sandbox),
 metrónomo acústico, rueda del Círculo de Quintas, modo Reto 60s y diagnóstico adaptativo.
 """
@@ -129,10 +129,10 @@ class MusicalTrainerWindow(QMainWindow):
         self._switch_discipline("notes")
 
     def _setup_window(self) -> None:
-        self.setWindowTitle("MediaHub • MusicalTrainer — Conservatorio Interactivo")
+        self.setWindowTitle("UnifySuite • MusicalTrainer — Conservatorio Interactivo")
         self.setMinimumSize(1160, 790)
         self.resize(1260, 840)
-        ico_path = _get_asset_path(os.path.join("assets", "hub", "Media-Hub.ico"))
+        ico_path = _get_asset_path(os.path.join("assets", "hub", "UnifySuite.ico"))
         if os.path.isfile(ico_path):
             self.setWindowIcon(QIcon(ico_path))
 

@@ -44,7 +44,7 @@ class ConservatoryAudioEngine:
         self.enabled: bool = True
         self._timbre: str = "piano"
         self.volume: float = 0.85
-        self._cache_dir = os.path.join(tempfile.gettempdir(), "mediahub_musicaltrainer_audio")
+        self._cache_dir = os.path.join(tempfile.gettempdir(), "unifysuite_musicaltrainer_audio")
         os.makedirs(self._cache_dir, exist_ok=True)
         self._lock = threading.Lock()
 
